@@ -1,14 +1,5 @@
 __pycache__/
 *.py[cod]
 *.log
-*.autosave
-pbtk.egg-info
-build/
-*.kate-swp
 .goutputstream-*
-
-# The following is related to building packages
-vendor/
-repo/
-.flatpak-builder/
-*.snap
+.venv/

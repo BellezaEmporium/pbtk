@@ -1,0 +1,18 @@
+# GUI and WebEngine
+PyQt6
+PyQt6-WebEngine
+
+# Protobuf
+protobuf
+
+# HTTP requests
+requests
+
+# For XML handling
+lxml
+
+# For Qt Designer UI
+PyQt6-sip
+
+# For web extraction - sheesh
+websockets
